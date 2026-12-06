@@ -1,0 +1,1 @@
+把这个文件夹里的所有文件（包括隐藏的 .github 文件夹）拖进 GitHub 仓库页面上传，然后到 Actions 页面运行 "Build game"。
